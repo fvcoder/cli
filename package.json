@@ -25,7 +25,7 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "release": "dotenv -- release-it -ci"
+    "release": "release-it -ci"
   },
   "devDependencies": {
     "@types/gunzip-maybe": "1.4.3",
