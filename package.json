@@ -1,7 +1,7 @@
 {
   "name": "@fvcoder/cli",
   "description": "Utilidades cli para Fernando Ticona",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "author": "Fernando Ticona <fvcoder1@gmail.com>",
   "license": "MIT",
   "homepage": "https://github.com/fvcoder/cli",
@@ -25,7 +25,7 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "release": "dotenv-cli  -- release-it -ci"
+    "release": "dotenv -- release-it -ci"
   },
   "devDependencies": {
     "@types/gunzip-maybe": "1.4.3",
