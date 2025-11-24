@@ -1,7 +1,7 @@
 {
   "name": "@fvcoder/cli",
   "description": "Utilidades cli para Fernando Ticona",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "Fernando Ticona <fvcoder1@gmail.com>",
   "license": "MIT",
   "homepage": "https://github.com/fvcoder/cli",
