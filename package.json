@@ -1,17 +1,16 @@
 {
   "name": "@fvcoder/cli",
-  "description": "Generador de proyectos para Fernando Ticona",
-  "version": "1.0.3",
+  "description": "Utilidades cli para Fernando Ticona",
+  "version": "0.0.1",
   "author": "Fernando Ticona <fvcoder1@gmail.com>",
   "license": "MIT",
-  "homepage": "https://github.com/fvcoder/fvcoder#readme",
+  "homepage": "https://github.com/fvcoder/cli",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fvcoder/fvcoder.git",
-    "directory": "packages/cli"
+    "url": "https://github.com/fvcoder/cli.git"
   },
   "bugs": {
-    "url": "https://github.com/fvcoder/fvcoder/issues"
+    "url": "https://github.com/fvcoder/cli/issues"
   },
   "bin": {
     "fvcoder": "./dist/index.js"
@@ -40,6 +39,7 @@
     "vite": "7.2.4"
   },
   "dependencies": {
+    "@release-it/conventional-changelog": "^10.0.2",
     "@remix-run/web-fetch": "4.4.2",
     "chalk": "5.6.2",
     "commander": "14.0.2",
